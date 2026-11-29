@@ -87,7 +87,7 @@ Python is too heavy, Rust is complex for portability, so the choice is **C/C++**
 Only after the first design
 Should not be really complicated (small module that costs a few bucks)
 but need to see if it could provide the voltage necessary for the op amps
-Will be developed soon
+Will be developed with the 220v input
 
 
 ## USB/SD card support for .ild show
