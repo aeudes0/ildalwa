@@ -1,0 +1,11 @@
+# Local obsidian settings (plugins, UI, ...)
+
+
+.obsidian
+*.h
+*.o 
+
+
+# KiCad project local settings (UI layout, grid size, window positions)
+*.kicad_prl
+/.history
